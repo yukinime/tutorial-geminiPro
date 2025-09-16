@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 
 export function Header() {
-	const encodedUrl = "aHR0cHM6Ly9nc2FpZC5zaG9ydC5neS8xNTk="; // base64
+	const encodedUrl = "aHR0cHM6Ly9nc2FpZC5zaG9ydC5neS8xNjI="; // base64
 
 	return (
 		<motion.header
